@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Za Leona</title>
+<style>
+body{margin:0;height:100vh;display:flex;justify-content:center;align-items:center;background:linear-gradient(45deg,#667eea,#764ba2,#f093fb);background-size:400% 400%;animation:g 15s ease infinite;font-family:Arial,sans-serif}
+@keyframes g{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+button{background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.5);color:#fff;font-size:1.5rem;padding:20px 50px;border-radius:50px;cursor:pointer;backdrop-filter:blur(10px);transition:.4s}
+button:hover{transform:scale(1.1)}
+#l{max-width:500px;background:rgba(255,255,255,.95);padding:40px;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.2);transform:scale(0);opacity:0;transition:.6s;display:none}
+#l.show{transform:scale(1);opacity:1}
+h1{color:#764ba2}
+p{color:#555;line-height:1.6}
+b{color:#764ba2}
+</style>
+</head>
+<body>
+<button onclick="r()">Click Here</button>
+<div id="l">
+<h1>Volim te ljubavi ❤️</h1>
+<p>Znam da ti je u poslednje vreme bilo jako teško, i želim da znaš da <b>ja tebe vidim</b>. Vidim koliko toga nosiš na sebi, koliko se boriš, i koliko si hrabar čak i onih dana kada se tako ne osećaš.</p>
+<p>Ali evo šta je stvar — <b>ne moraš sve ovo sam da preživljavaš</b>. Ja sam ovde, držim te za ruku kroz svaku tešku noć, svaku sumnju i svaki trenutak. Tvoje borbe me ne odbijaju — one me čine da te volim još jače.</p>
+<p>Volim kako se smeješ, kako toliko duboko brineš o drugima, kako nastavljaš napred čak i kada je teško. Volim tvoje srce, tvoj um i svaku sitnicu koja čini tebe <b>tobom</b>. Ti si moja omiljena osoba na celom svetu.</p>
+<p>Zato, molim te, pusti me unutra. Pusti me da budem tvoje sigurno mesto, tvoja utjeha, tvoja osoba. <b>Ja ne idem nikuda.</b> Preživećemo ovo zajedno, dan po dan.</p>
+<p>Volim te više nego što reči mogu da izraze, Leone. 💖</p>
+<p style="color:#888;font-style:italic">Zauvek tvoja</p>
+</div>
+<script>
+function r(){document.querySelector('button').style.display='none';document.getElementById('l').style.display='block';setTimeout(()=>document.getElementById('l').classList.add('show'),10)}
+</script>
+</body>
+</html>
